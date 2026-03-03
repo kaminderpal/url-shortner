@@ -11,6 +11,7 @@ npm run dev
 
 Server starts at `http://localhost:3000`.
 Set `LOG_LEVEL` (for example `debug`, `info`, `warn`, `error`) to control Winston log verbosity.
+Each HTTP request is logged with method, path, status, and latency.
 
 ## API
 
